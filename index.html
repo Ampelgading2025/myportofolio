@@ -1,1 +1,224 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Dina & Irma</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #a855f7, #3b82f6);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 1rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc70;
+    }
+
+    section {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 80vh;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+    }
+
+    .hero img:hover {
+      transform: scale(1.05);
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      max-width: 600px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #3b82f6;
+      padding: 10px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 25px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #3b82f6;
+      color: #fff;
+    }
+
+    .about, .skills, .contact {
+      background: rgba(255, 255, 255, 0.1);
+      margin: 40px 0;
+      border-radius: 20px;
+      padding: 60px 20px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+
+    .about:hover, .skills:hover, .contact:hover {
+      transform: translateY(-5px);
+    }
+
+    h3 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #ffcc70;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .skill {
+      background: #fff;
+      color: #3b82f6;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 600;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: #3b82f6;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+      }
+
+      header h1 {
+        text-align: center;
+        width: 100%;
+      }
+
+      .hero h2 {
+        font-size: 1.6rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dina & Irma</h1>
+    <nav>
+      <a href="#about">Tentang</a>
+      <a href="#skills">Keahlian</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="https://i.imgur.com/ZQZQZQZ.png" alt="Foto Profil">
+    <h2>Halo, Kami Dina & Irma 👋</h2>
+    <p>Kami adalah siswa SMK yang bersemangat di bidang teknologi dan desain. Kami ingin terus berkembang dan berkontribusi melalui karya digital yang kreatif dan profesional.</p>
+    <a href="#contact" class="btn">Hubungi Kami</a>
+  </section>
+
+  <section id="about" class="about">
+    <h3>Tentang Kami</h3>
+    <p>Kami adalah siswa SMK yang memiliki minat besar di bidang desain web, pemrograman, dan pengembangan teknologi modern. Kami senang belajar hal baru dan siap untuk beradaptasi di dunia kerja profesional setelah lulus nanti.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h3>Keahlian</h3>
+    <div class="skills-list">
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Desain Grafis</div>
+      <div class="skill">UI/UX</div>
+      <div class="skill">Canva</div>
+      <div class="skill">Microsoft Office</div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h3>Kontak</h3>
+    <p>Email: <a href="mailto:dina.irma@email.com" style="color:#ffcc70;text-decoration:none;">dina.irma@email.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/" style="color:#ffcc70;text-decoration:none;">@dina.irma</a></p>
+    <p>Telepon: 08xx-xxxx-xxxx</p>
+  </section>
+
+  <footer>
+    © 2025 Dina & Irma. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>
